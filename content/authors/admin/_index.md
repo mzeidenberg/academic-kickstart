@@ -62,7 +62,7 @@ user_groups:
 - Visitors
 ---
 
-I am a Clinical Associate Professor of Computer Science at the Courant Institute of New York University. At NYU, I teach _Introduction to Computer Programming with AI Assistance_ and _Data Management and Analysis_, both for undergraduates. Formerly, I taught the graduate-level _Database Systems_ course. I also formerly was the faculty director for and an instructor in Courant’s [Pathways to AI](https://cims.nyu.edu/ai/educational-programs/pathways-ai/) program, a summer program that introduced undergraduates to AI research.
+I am a Clinical Associate Professor of Computer Science at the Courant Institute of New York University. At NYU, I teach _Introduction to Computer Programming with AI Assistance_ and _Data Management and Analysis_, both for undergraduates. Formerly, I taught the graduate-level _Database Systems_ course. I also formerly was the faculty director for and an instructor in Courant’s Pathways to AI program, a summer program that introduced undergraduates to AI research.
 
 My career has been focused on research and teaching
 in the areas of data science, artifical intelligence, machine learning, 
